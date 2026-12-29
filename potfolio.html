@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Rashedujjaman — SQA Engineer &amp; Test Automation Specialist</title>
+  <meta name="description" content="5+ years of experience delivering reliable web, mobile, API, and enterprise software. Available for Full-Time, Part-Time, Contractual QA Sprints &amp; Audits." />
+
+  <!-- Open Graph / Social Sharing Meta Tags -->
+  <meta property="og:title" content="Md. Rashedujjaman — SQA Engineer &amp; Test Automation Specialist" />
+  <meta property="og:description" content="SQA Engineer with 5+ years of experience in Playwright, Cypress, Selenium, Postman, JMeter &amp; CI/CD. Available globally." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+          },
+          colors: {
+            midnight: {
+              950: '#04070D',
+              900: '#0B1120',
+              800: '#111827',
+            },
+            brand: {
+              50: '#EEF2FF',
+              100: '#E0E7FF',
+              400: '#818CF8',
+              500: '#6366F1',
+              600: '#4F46E5',
+              700: '#4338CA',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    .hero-grid {
+      background-image: radial-gradient(rgba(15, 23, 42, 0.06) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .dark .hero-grid {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+    }
+    .typing-cursor {
+      display: inline-block;
+      width: 3px;
+      height: 1.05em;
+      background-color: #4F46E5;
+      margin-left: 4px;
+      vertical-align: -0.15em;
+      animation: blink-cursor 0.8s steps(2, start) infinite;
+    }
+    .dark .typing-cursor {
+      background-color: #818CF8;
+    }
+    @keyframes blink-cursor {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    @keyframes float-slow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .orbit-float-1 { animation: float-slow 4.2s ease-in-out infinite; }
+    .orbit-float-2 { animation: float-slow 4.8s ease-in-out 0.6s infinite; }
+    .orbit-float-3 { animation: float-slow 5.1s ease-in-out 1.2s infinite; }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, 0.35); border-radius: 9999px; }
+    @media print {
+      header, #mobile-menu, .no-print, #inquiry-form-wrapper, #toast-container, #whatsapp-float { display: none !important; }
+      body { background: #ffffff !important; color: #0F172A !important; }
+      section { padding-top: 1.5rem !important; padding-bottom: 1.5rem !important; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="bg-[#F8FAFC] text-slate-900 dark:bg-midnight-950 dark:text-slate-100 font-sans antialiased selection:bg-brand-600 selection:text-white transition-colors duration-300">
+
+  <!-- 1. Sticky Glassmorphic Navbar -->
+  <header class="sticky top-0 z-40 w-full border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-midnight-900/85 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2 font-bold text-lg tracking-tight">
+        <span class="font-mono text-slate-900 dark:text-white">rashed<span class="text-brand-600 dark:text-brand-400">.qa</span></span>
+        <span class="inline-flex items-center justify-center w-4 h-4 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400" title="Verified SQA Engineer">
+          <i data-lucide="check" class="w-2.5 h-2.5 stroke-[3]"></i>
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#services" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Services</a>
+        <a href="#process" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Process</a>
+        <a href="#case-studies" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Case Studies</a>
+        <a href="#experience" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Experience</a>
+        <a href="#skills" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Skills</a>
+        <a href="#contact" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button id="theme-toggle" aria-label="Toggle Dark Mode" class="p-2 rounded-lg border border-slate-200/80 dark:border-slate-700/80 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+          <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+        </button>
+
+        <a href="./Md_Rashedujjaman_SQA_Engineer_CV.pdf" download="Md_Rashedujjaman_SQA_Engineer_CV.pdf" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 text-sm font-medium rounded-lg border border-slate-200/80 dark:border-slate-700/80 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+          <i data-lucide="download" class="w-3.5 h-3.5"></i>
+          <span>Download CV</span>
+        </a>
+
+        <a href="#contact" class="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-semibold rounded-lg bg-slate-900 hover:bg-brand-600 dark:bg-brand-600 dark:hover:bg-brand-700 text-white shadow-sm transition-all">
+          <span>Hire Me</span>
+          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        </a>
+
+        <button id="mobile-menu-btn" aria-label="Open menu" class="md:hidden p-2 rounded-lg border border-slate-200/80 dark:border-slate-700/80 text-slate-700 dark:text-slate-200">
+          <i data-lucide="menu" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-midnight-900 px-4 py-4 space-y-3 text-sm font-medium">
+      <a href="#services" class="block py-1 text-slate-700 dark:text-slate-200 hover:text-brand-600">Services</a>
+      <a href="#process" class="block py-1 text-slate-700 dark:text-slate-200 hover:text-brand-600">Process</a>
+      <a href="#case-studies" class="block py-1 text-slate-700 dark:text-slate-200 hover:text-brand-600">Case Studies</a>
+      <a href="#experience" class="block py-1 text-slate-700 dark:text-slate-200 hover:text-brand-600">Experience</a>
+      <a href="#skills" class="block py-1 text-slate-700 dark:text-slate-200 hover:text-brand-600">Skills</a>
+      <a href="#contact" class="block py-1 text-slate-700 dark:text-slate-200 hover:text-brand-600">Contact</a>
+      <a href="./Md_Rashedujjaman_SQA_Engineer_CV.pdf" download="Md_Rashedujjaman_SQA_Engineer_CV.pdf" class="w-full mt-2 inline-flex items-center justify-center gap-1.5 px-3 py-2 text-sm font-medium rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200">
+        <i data-lucide="download" class="w-3.5 h-3.5"></i>
+        <span>Download CV</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- 2. Hero Section -->
+  <section id="top" class="relative overflow-hidden border-b border-slate-200/80 dark:border-slate-800/80 bg-gradient-to-br from-slate-50 via-white to-brand-50/60 dark:from-midnight-950 dark:via-midnight-900 dark:to-slate-900">
+    <div class="absolute inset-0 hero-grid pointer-events-none opacity-60"></div>
+    <div class="absolute -top-32 -right-32 w-[480px] h-[480px] bg-brand-500/10 dark:bg-brand-500/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-emerald-500/10 dark:bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left: Personal Intro -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-900 bg-white/90 dark:bg-emerald-950/60 shadow-sm text-emerald-700 dark:text-emerald-300 text-xs font-semibold">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+            </span>
+            Open to Full-Time, Remote &amp; Contractual QA
+          </div>
+
+          <div class="space-y-2">
+            <p class="text-sm sm:text-base font-mono font-semibold text-brand-600 dark:text-brand-400">Hello, I'm</p>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-slate-900 dark:text-white">
+              Md. Rashedujjaman
+            </h1>
+            <p class="text-xl sm:text-2xl lg:text-3xl font-bold min-h-[2.25rem]">
+              <span id="typing-role" class="bg-gradient-to-r from-brand-600 via-indigo-500 to-emerald-600 dark:from-brand-400 dark:via-indigo-300 dark:to-emerald-400 bg-clip-text text-transparent"></span><span class="typing-cursor"></span>
+            </p>
+          </div>
+
+          <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-xl">
+            With <span class="font-semibold text-slate-900 dark:text-white">5+ years of hands-on experience</span>, I help startups and engineering teams ship reliable web, mobile, API, and enterprise software using Playwright, Cypress, Selenium, Postman, and JMeter.
+          </p>
+
+          <!-- CTAs -->
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a href="#contact" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-slate-900 hover:bg-brand-600 dark:bg-brand-600 dark:hover:bg-brand-700 text-white text-sm font-semibold shadow-lg shadow-slate-900/10 dark:shadow-brand-600/20 transition-all">
+              <span>Hire Me</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="./Md_Rashedujjaman_SQA_Engineer_CV.pdf" download="Md_Rashedujjaman_SQA_Engineer_CV.pdf" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl border border-slate-300/90 dark:border-slate-700 bg-white dark:bg-midnight-800 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-100 text-sm font-semibold shadow-sm transition-all">
+              <i data-lucide="download" class="w-4 h-4 text-brand-600 dark:text-brand-400"></i>
+              <span>Download CV</span>
+            </a>
+          </div>
+
+          <!-- Social Icon Bar -->
+          <div class="flex flex-wrap items-center gap-2.5 pt-2">
+            <a href="https://linkedin.com/in/rashedujjaman-rion" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-midnight-800 hover:border-brand-500 text-xs font-semibold text-slate-700 dark:text-slate-200 shadow-sm transition-colors">
+              <svg class="w-3.5 h-3.5 text-[#0A66C2] fill-current" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/rashedrion" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-midnight-800 hover:border-brand-500 text-xs font-semibold text-slate-700 dark:text-slate-200 shadow-sm transition-colors">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://wa.me/8801932111520" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-midnight-800 hover:border-emerald-500 text-xs font-semibold text-slate-700 dark:text-slate-200 shadow-sm transition-colors">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5 text-emerald-600"></i>
+              <span>WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Orbit Skill Ring Portrait -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <div class="relative w-[320px] h-[320px] sm:w-[390px] sm:h-[390px] flex items-center justify-center">
+            <!-- Outer Dotted Orbit Ring -->
+            <div class="absolute inset-4 rounded-full border-2 border-dashed border-slate-300/90 dark:border-slate-700/90 pointer-events-none"></div>
+            <!-- Soft Background Halo -->
+            <div class="absolute inset-12 rounded-full bg-gradient-to-tr from-sky-100 via-indigo-50 to-emerald-50 dark:from-brand-950/60 dark:via-slate-800/80 dark:to-emerald-950/40 blur-sm pointer-events-none"></div>
+
+            <!-- Center Circular Profile Photo -->
+            <div class="relative z-10 w-52 h-52 sm:w-64 sm:h-64 rounded-full overflow-hidden border-[6px] border-white dark:border-midnight-900 shadow-2xl shadow-brand-600/15 bg-sky-100 dark:bg-midnight-800 flex items-center justify-center">
+              <img src="./profile.jpg" alt="Md. Rashedujjaman" class="w-full h-full object-cover object-top" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="hidden absolute inset-0 flex-col items-center justify-center bg-gradient-to-br from-slate-900 to-indigo-950 text-white p-6 text-center">
+                <span class="text-5xl font-extrabold font-mono bg-gradient-to-br from-indigo-400 to-emerald-400 bg-clip-text text-transparent">MR</span>
+                <span class="mt-2 text-[11px] font-mono text-slate-400">profile.jpg</span>
+              </div>
+            </div>
+
+            <!-- Orbit 1: Playwright -->
+            <div class="orbit-float-1 absolute top-2 left-3 sm:top-3 sm:left-4 z-20 flex flex-col items-center">
+              <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-white dark:bg-midnight-800 border border-slate-200/90 dark:border-slate-700 shadow-lg flex items-center justify-center text-emerald-600 dark:text-emerald-400">
+                <i data-lucide="drama" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+              </div>
+              <span class="mt-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-white/95 dark:bg-midnight-900/95 text-slate-800 dark:text-slate-100 border border-slate-200/80 dark:border-slate-700 shadow-sm">Playwright</span>
+            </div>
+
+            <!-- Orbit 2: Cypress -->
+            <div class="orbit-float-2 absolute top-3 right-3 sm:top-4 sm:right-4 z-20 flex flex-col items-center">
+              <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-white dark:bg-midnight-800 border border-slate-200/90 dark:border-slate-700 shadow-lg flex items-center justify-center text-brand-600 dark:text-brand-400">
+                <i data-lucide="check-circle-2" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+              </div>
+              <span class="mt-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-white/95 dark:bg-midnight-900/95 text-slate-800 dark:text-slate-100 border border-slate-200/80 dark:border-slate-700 shadow-sm">Cypress</span>
+            </div>
+
+            <!-- Orbit 3: API Testing -->
+            <div class="orbit-float-3 absolute top-1/2 -translate-y-1/2 -left-1 sm:-left-2 z-20 flex flex-col items-center">
+              <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-white dark:bg-midnight-800 border border-slate-200/90 dark:border-slate-700 shadow-lg flex items-center justify-center text-sky-600 dark:text-sky-400">
+                <i data-lucide="webhook" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+              </div>
+              <span class="mt-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-white/95 dark:bg-midnight-900/95 text-slate-800 dark:text-slate-100 border border-slate-200/80 dark:border-slate-700 shadow-sm">API Testing</span>
+            </div>
+
+            <!-- Orbit 4: Selenium -->
+            <div class="orbit-float-1 absolute top-1/2 -translate-y-1/2 -right-1 sm:-right-2 z-20 flex flex-col items-center">
+              <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-white dark:bg-midnight-800 border border-slate-200/90 dark:border-slate-700 shadow-lg flex items-center justify-center text-amber-600 dark:text-amber-400">
+                <i data-lucide="bot" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+              </div>
+              <span class="mt-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-white/95 dark:bg-midnight-900/95 text-slate-800 dark:text-slate-100 border border-slate-200/80 dark:border-slate-700 shadow-sm">Selenium</span>
+            </div>
+
+            <!-- Orbit 5: JMeter / k6 -->
+            <div class="orbit-float-2 absolute bottom-2 left-4 sm:bottom-3 sm:left-6 z-20 flex flex-col items-center">
+              <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-white dark:bg-midnight-800 border border-slate-200/90 dark:border-slate-700 shadow-lg flex items-center justify-center text-rose-600 dark:text-rose-400">
+                <i data-lucide="gauge" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+              </div>
+              <span class="mt-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-white/95 dark:bg-midnight-900/95 text-slate-800 dark:text-slate-100 border border-slate-200/80 dark:border-slate-700 shadow-sm">JMeter · k6</span>
+            </div>
+
+            <!-- Orbit 6: CI/CD -->
+            <div class="orbit-float-3 absolute bottom-2 right-4 sm:bottom-3 sm:right-6 z-20 flex flex-col items-center">
+              <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-white dark:bg-midnight-800 border border-slate-200/90 dark:border-slate-700 shadow-lg flex items-center justify-center text-indigo-600 dark:text-indigo-400">
+                <i data-lucide="git-branch" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+              </div>
+              <span class="mt-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-white/95 dark:bg-midnight-900/95 text-slate-800 dark:text-slate-100 border border-slate-200/80 dark:border-slate-700 shadow-sm">CI/CD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Trusted Capabilities Strip -->
+  <section class="bg-white dark:bg-midnight-900/70 border-b border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="flex items-center gap-4 p-4 rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-midnight-800">
+          <div class="w-11 h-11 rounded-lg bg-brand-50 dark:bg-brand-500/15 text-brand-600 dark:text-brand-400 flex items-center justify-center shrink-0">
+            <i data-lucide="award" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0">
+            <div class="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white font-mono whitespace-nowrap">5+ Years</div>
+            <div class="text-xs text-slate-600 dark:text-slate-400 truncate">Software QA &amp; Automation</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 p-4 rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-midnight-800">
+          <div class="w-11 h-11 rounded-lg bg-emerald-50 dark:bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
+            <i data-lucide="layers" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0">
+            <div class="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white font-mono whitespace-nowrap">Web · App · API</div>
+            <div class="text-xs text-slate-600 dark:text-slate-400 truncate">End-to-End Test Coverage</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 p-4 rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-midnight-800">
+          <div class="w-11 h-11 rounded-lg bg-slate-200/70 dark:bg-slate-700/60 text-slate-700 dark:text-slate-200 flex items-center justify-center shrink-0">
+            <i data-lucide="git-branch" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0">
+            <div class="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white font-mono whitespace-nowrap">CI/CD Ready</div>
+            <div class="text-xs text-slate-600 dark:text-slate-400 truncate">GitHub Actions · Jenkins · Docker</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 p-4 rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-midnight-800">
+          <div class="w-11 h-11 rounded-lg bg-amber-50 dark:bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
+            <i data-lucide="globe" class="w-5 h-5"></i>
+          </div>
+          <div class="min-w-0">
+            <div class="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white font-mono whitespace-nowrap">Global Remote</div>
+            <div class="text-xs text-slate-600 dark:text-slate-400 truncate">Full-Time · Part-Time · Contract</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Services & Engagement Models -->
+  <section id="services" class="py-20 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <span class="text-xs font-mono font-semibold uppercase tracking-widest text-brand-600 dark:text-brand-400">Engagement Models</span>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">How We Can Work Together</h2>
+        <p class="mt-3 text-slate-600 dark:text-slate-400">Flexible collaboration designed for hiring managers building core QA teams and founders who need reliable release confidence fast.</p>
+      </div>
+
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <div class="group rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-midnight-800 p-7 hover:border-brand-500/50 hover:shadow-lg hover:shadow-slate-900/5 transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-brand-50 dark:bg-brand-500/15 text-brand-600 dark:text-brand-400 flex items-center justify-center mb-5">
+              <i data-lucide="briefcase" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Full-Time / Remote SQA Engineer</h3>
+            <p class="mt-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              Embedded in your Agile team owning test strategy, automation suites, API validation, and release sign-off.
+            </p>
+            <ul class="mt-5 space-y-2.5 text-sm text-slate-700 dark:text-slate-300">
+              <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Test planning &amp; risk-based coverage</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Cross-functional sprint collaboration</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Mentoring &amp; QA release sign-off</span></li>
+            </ul>
+          </div>
+          <a href="#contact" onclick="preselectEngagement('Full-Time Role')" class="mt-7 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 dark:text-brand-400 group-hover:translate-x-0.5 transition-transform">
+            Discuss a Full-Time Role <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <div class="group rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-midnight-800 p-7 hover:border-brand-500/50 hover:shadow-lg hover:shadow-slate-900/5 transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 dark:bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-5">
+              <i data-lucide="cpu" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Contractual Automation Sprint</h3>
+            <p class="mt-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              Build scalable Playwright, Cypress, or Selenium frameworks with POM, data-driven testing, and CI/CD pipelines.
+            </p>
+            <ul class="mt-5 space-y-2.5 text-sm text-slate-700 dark:text-slate-300">
+              <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>API + UI hybrid automation architecture</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Parallel matrix sharding &amp; Docker</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>GitHub Actions / Jenkins integration</span></li>
+            </ul>
+          </div>
+          <a href="#contact" onclick="preselectEngagement('Contractual QA Sprint')" class="mt-7 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 dark:text-brand-400 group-hover:translate-x-0.5 transition-transform">
+            Book an Automation Sprint <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <div class="group rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-midnight-800 p-7 hover:border-brand-500/50 hover:shadow-lg hover:shadow-slate-900/5 transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-200 flex items-center justify-center mb-5">
+              <i data-lucide="shield-check" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Part-Time QA Audit &amp; Load Testing</h3>
+            <p class="mt-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              Pre-launch manual/exploratory testing, JMeter/k6 concurrency checks, RBAC &amp; OWASP security basics, and detailed bug reports.
+            </p>
+            <ul class="mt-5 space-y-2.5 text-sm text-slate-700 dark:text-slate-300">
+              <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Actionable bug reports with logs</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Concurrency &amp; bottleneck discovery</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 mt-0.5 shrink-0"></i><span>Pre-launch readiness verification</span></li>
+            </ul>
+          </div>
+          <a href="#contact" onclick="preselectEngagement('Load & Security Audit')" class="mt-7 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 dark:text-brand-400 group-hover:translate-x-0.5 transition-transform">
+            Request a QA Audit <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. End-to-End QA Engineering Process & GitHub Repos -->
+  <section id="process" class="py-20 lg:py-24 bg-white dark:bg-midnight-900/60 border-y border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <span class="text-xs font-mono font-semibold uppercase tracking-widest text-brand-600 dark:text-brand-400">Methodology &amp; Open Source</span>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">End-to-End QA Engineering Process</h2>
+        <p class="mt-3 text-slate-600 dark:text-slate-400">A structured quality lifecycle that catches critical defects early and automates repeatable checks inside CI/CD.</p>
+      </div>
+
+      <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+        <div class="rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-midnight-800 p-5">
+          <div class="text-xs font-mono font-bold text-brand-600 dark:text-brand-400">01</div>
+          <h3 class="mt-2 text-sm font-bold text-slate-900 dark:text-white">Requirement &amp; Risk Analysis</h3>
+          <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400">Identify critical user journeys, edge cases, and release risks early.</p>
+        </div>
+        <div class="rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-midnight-800 p-5">
+          <div class="text-xs font-mono font-bold text-brand-600 dark:text-brand-400">02</div>
+          <h3 class="mt-2 text-sm font-bold text-slate-900 dark:text-white">Manual &amp; API Validation</h3>
+          <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400">Exploratory checks, schema contracts, and DB integrity verification.</p>
+        </div>
+        <div class="rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-midnight-800 p-5">
+          <div class="text-xs font-mono font-bold text-brand-600 dark:text-brand-400">03</div>
+          <h3 class="mt-2 text-sm font-bold text-slate-900 dark:text-white">Hybrid Automation (UI + API)</h3>
+          <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400">Fast, maintainable Playwright, Cypress &amp; Selenium POM suites.</p>
+        </div>
+        <div class="rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-midnight-800 p-5">
+          <div class="text-xs font-mono font-bold text-brand-600 dark:text-brand-400">04</div>
+          <h3 class="mt-2 text-sm font-bold text-slate-900 dark:text-white">Load &amp; Security Checks</h3>
+          <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400">JMeter/k6 stress tests, RBAC, and OWASP Top 10 baseline checks.</p>
+        </div>
+        <div class="rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-midnight-800 p-5 sm:col-span-2 lg:col-span-1">
+          <div class="text-xs font-mono font-bold text-emerald-600 dark:text-emerald-400">05</div>
+          <h3 class="mt-2 text-sm font-bold text-slate-900 dark:text-white">CI/CD &amp; Release Sign-Off</h3>
+          <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400">Automated pipelines, Allure reports, and confident go-live approval.</p>
+        </div>
+      </div>
+
+      <div class="mt-14">
+        <div class="flex items-center justify-between mb-6">
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
+            <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            Featured Automation Frameworks
+          </h3>
+          <a href="https://github.com/rashedrion" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-brand-600 dark:text-brand-400 hover:underline inline-flex items-center gap-1">
+            github.com/rashedrion <i data-lucide="external-link" class="w-3 h-3"></i>
+          </a>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/60 dark:bg-midnight-800 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/50 px-2.5 py-1 rounded-md border border-emerald-200/60 dark:border-emerald-900">TypeScript · POM</span>
+                <button onclick="copyText('PlayWright_POM', 'Repo name copied!')" class="text-xs font-mono text-slate-500 hover:text-brand-600 inline-flex items-center gap-1 transition-colors">
+                  <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy
+                </button>
+              </div>
+              <h4 class="mt-4 font-mono text-sm font-bold text-slate-900 dark:text-white break-all">PlayWright_POM</h4>
+              <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Scalable Playwright TypeScript Page Object Model automation framework built for clean maintainability and fast regression execution.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-200/60 dark:border-slate-700/70 flex items-center justify-between gap-2">
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-600 dark:text-slate-300">
+                <span class="px-2 py-0.5 rounded bg-white dark:bg-slate-700/60 border border-slate-200/60 dark:border-slate-600/40">Playwright</span>
+                <span class="px-2 py-0.5 rounded bg-white dark:bg-slate-700/60 border border-slate-200/60 dark:border-slate-600/40">POM</span>
+              </div>
+              <a href="https://github.com/rashedrion/PlayWright_POM" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-600 dark:text-brand-400 inline-flex items-center gap-1 hover:underline shrink-0">
+                View <i data-lucide="external-link" class="w-3 h-3"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/60 dark:bg-midnight-800 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-brand-700 dark:text-brand-400 bg-brand-50 dark:bg-brand-950/50 px-2.5 py-1 rounded-md border border-brand-200/60 dark:border-brand-900">Python · UI Suite</span>
+                <button onclick="copyText('playwright-with-python-saucedemo-', 'Repo name copied!')" class="text-xs font-mono text-slate-500 hover:text-brand-600 inline-flex items-center gap-1 transition-colors">
+                  <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy
+                </button>
+              </div>
+              <h4 class="mt-4 font-mono text-sm font-bold text-slate-900 dark:text-white break-all">playwright-with-python-saucedemo-</h4>
+              <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Python and Playwright functional UI test suite covering end-to-end user flows with clean, readable assertions.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-200/60 dark:border-slate-700/70 flex items-center justify-between gap-2">
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-600 dark:text-slate-300">
+                <span class="px-2 py-0.5 rounded bg-white dark:bg-slate-700/60 border border-slate-200/60 dark:border-slate-600/40">Python</span>
+                <span class="px-2 py-0.5 rounded bg-white dark:bg-slate-700/60 border border-slate-200/60 dark:border-slate-600/40">UI</span>
+              </div>
+              <a href="https://github.com/rashedrion/playwright-with-python-saucedemo-" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-600 dark:text-brand-400 inline-flex items-center gap-1 hover:underline shrink-0">
+                View <i data-lucide="external-link" class="w-3 h-3"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/60 dark:bg-midnight-800 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-amber-700 dark:text-amber-400 bg-amber-50 dark:bg-amber-950/50 px-2.5 py-1 rounded-md border border-amber-200/60 dark:border-amber-900">Java · BDD</span>
+                <button onclick="copyText('SwagLabs_WebAutomation_Cucumber', 'Repo name copied!')" class="text-xs font-mono text-slate-500 hover:text-brand-600 inline-flex items-center gap-1 transition-colors">
+                  <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy
+                </button>
+              </div>
+              <h4 class="mt-4 font-mono text-sm font-bold text-slate-900 dark:text-white break-all">SwagLabs_WebAutomation_Cucumber</h4>
+              <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                BDD test automation framework using Cucumber and Selenium Java structured around maintainable page objects and readable feature specs.
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-200/60 dark:border-slate-700/70 flex items-center justify-between gap-2">
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-600 dark:text-slate-300">
+                <span class="px-2 py-0.5 rounded bg-white dark:bg-slate-700/60 border border-slate-200/60 dark:border-slate-600/40">Selenium</span>
+                <span class="px-2 py-0.5 rounded bg-white dark:bg-slate-700/60 border border-slate-200/60 dark:border-slate-600/40">BDD</span>
+              </div>
+              <a href="https://github.com/rashedrion/SwagLabs_WebAutomation_Cucumber" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-600 dark:text-brand-400 inline-flex items-center gap-1 hover:underline shrink-0">
+                View <i data-lucide="external-link" class="w-3 h-3"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Selected Case Studies -->
+  <section id="case-studies" class="py-20 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="max-w-2xl">
+          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-brand-600 dark:text-brand-400">Proven Track Record</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">Selected Case Studies</h2>
+          <p class="mt-3 text-slate-600 dark:text-slate-400">Click any project to inspect the testing scope, automation stack, and key validations.</p>
+        </div>
+
+        <div class="inline-flex flex-wrap gap-1.5 p-1 rounded-xl bg-white dark:bg-midnight-800 border border-slate-200/80 dark:border-slate-700/80 w-fit">
+          <button data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 dark:bg-brand-600 text-white shadow-sm transition-all">All</button>
+          <button data-filter="fintech" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all">FinTech</button>
+          <button data-filter="erp-saas" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all">ERP &amp; SaaS</button>
+          <button data-filter="web-ai" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all">Web &amp; AI</button>
+        </div>
+      </div>
+
+      <div id="case-studies-grid" class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- 7. Work Experience -->
+  <section id="experience" class="py-20 lg:py-24 bg-white dark:bg-midnight-900/60 border-y border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div>
+        <span class="text-xs font-mono font-semibold uppercase tracking-widest text-brand-600 dark:text-brand-400">Career History</span>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">Work Experience</h2>
+      </div>
+
+      <div class="mt-12 space-y-8 relative before:absolute before:left-[11px] before:top-2 before:bottom-2 before:w-px before:bg-slate-200 dark:before:bg-slate-700/80">
+        <div class="relative pl-10">
+          <span class="absolute left-0 top-1.5 w-6 h-6 rounded-full bg-brand-600 border-4 border-white dark:border-midnight-900"></span>
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/60 dark:bg-midnight-800 p-6 sm:p-7">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">SQA Engineer <span class="text-brand-600 dark:text-brand-400">| Softic OPC</span></h3>
+                <p class="text-xs font-mono text-slate-500 dark:text-slate-400 mt-0.5">On-site, Dhaka, Bangladesh</p>
+              </div>
+              <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-mono font-semibold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 border border-emerald-200/60 dark:border-emerald-900 w-fit">Oct 2023 – Present</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-brand-500 shrink-0"></span><span>Built Playwright &amp; Cypress E2E automation integrated with GitHub Actions for repeatable regression testing.</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-brand-500 shrink-0"></span><span>Maintained test plans, traceability matrices, and formal QA release sign-off reports.</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-brand-500 shrink-0"></span><span>Validated FinTech, wallet, accounting, and ERP workflows including transaction accuracy and permissions.</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-brand-500 shrink-0"></span><span>Executed Postman API testing and JMeter performance testing to uncover concurrency and latency issues.</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-brand-500 shrink-0"></span><span>Led defect triage, root cause analysis, release readiness checks, and mentored junior QA engineers.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="relative pl-10">
+          <span class="absolute left-0 top-1.5 w-6 h-6 rounded-full bg-slate-300 dark:bg-slate-600 border-4 border-white dark:border-midnight-900"></span>
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/60 dark:bg-midnight-800 p-6 sm:p-7">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">SQA Engineer <span class="text-brand-600 dark:text-brand-400">| Legoio</span></h3>
+                <p class="text-xs font-mono text-slate-500 dark:text-slate-400 mt-0.5">Remote</p>
+              </div>
+              <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-mono font-semibold bg-white dark:bg-slate-700/60 text-slate-700 dark:text-slate-300 border border-slate-200/70 dark:border-slate-600/40 w-fit">Apr 2022 – Jun 2023</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0"></span><span>Maintained Selenium WebDriver regression suites in Java using the Page Object Model (POM).</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0"></span><span>Validated API schemas, JWT authentication, webhook events, and error handling in Postman.</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0"></span><span>Performed manual, exploratory, and cross-browser testing of web and mobile apps for US clients.</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0"></span><span>Collaborated with distributed teams on sprint planning, defect triage, and release verification.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="relative pl-10">
+          <span class="absolute left-0 top-1.5 w-6 h-6 rounded-full bg-slate-300 dark:bg-slate-600 border-4 border-white dark:border-midnight-900"></span>
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/60 dark:bg-midnight-800 p-6 sm:p-7">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">Junior SQA Engineer <span class="text-brand-600 dark:text-brand-400">| Devstring InfoTech</span></h3>
+                <p class="text-xs font-mono text-slate-500 dark:text-slate-400 mt-0.5">Uttara, Dhaka, Bangladesh</p>
+              </div>
+              <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-mono font-semibold bg-white dark:bg-slate-700/60 text-slate-700 dark:text-slate-300 border border-slate-200/70 dark:border-slate-600/40 w-fit">Aug 2020 – Jan 2022</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0"></span><span>Executed manual, functional, UI, and regression testing for FinTech, e-commerce, and business apps.</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0"></span><span>Reported reproducible defects with severity, console logs, and network payload details.</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0"></span><span>Partnered with developers to reproduce issues, verify fixes, and complete regression sign-off.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Technical Stack Matrix -->
+  <section id="skills" class="py-20 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <span class="text-xs font-mono font-semibold uppercase tracking-widest text-brand-600 dark:text-brand-400">Technical Capabilities</span>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">Technical Stack Matrix</h2>
+      </div>
+
+      <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-midnight-800 p-6">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="p-2 rounded-lg bg-brand-50 dark:bg-brand-500/15 text-brand-600 dark:text-brand-400"><i data-lucide="clipboard-check" class="w-4 h-4"></i></span>
+            <h3 class="font-bold text-slate-900 dark:text-white">Testing &amp; QA</h3>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Test strategy &amp; planning, risk-based testing, functional, E2E, regression, exploratory, cross-browser &amp; mobile testing, RCA, release sign-off, UAT.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-midnight-800 p-6">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="p-2 rounded-lg bg-emerald-50 dark:bg-emerald-500/15 text-emerald-600 dark:text-emerald-400"><i data-lucide="code-2" class="w-4 h-4"></i></span>
+            <h3 class="font-bold text-slate-900 dark:text-white">Programming</h3>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-mono">
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">TypeScript</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">JavaScript</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Python</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Java</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">SQL</span>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-midnight-800 p-6">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="p-2 rounded-lg bg-brand-50 dark:bg-brand-500/15 text-brand-600 dark:text-brand-400"><i data-lucide="bot" class="w-4 h-4"></i></span>
+            <h3 class="font-bold text-slate-900 dark:text-white">Test Automation</h3>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-mono">
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Playwright</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Cypress</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Selenium WebDriver</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Appium</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">POM</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Cucumber BDD</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Data-Driven</span>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-midnight-800 p-6">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="p-2 rounded-lg bg-emerald-50 dark:bg-emerald-500/15 text-emerald-600 dark:text-emerald-400"><i data-lucide="gauge" class="w-4 h-4"></i></span>
+            <h3 class="font-bold text-slate-900 dark:text-white">API &amp; Performance</h3>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-mono">
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Postman</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Newman</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">REST Assured</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">API Contracts</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Schema Validation</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">JMeter</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">k6</span>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-midnight-800 p-6">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="p-2 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-200"><i data-lucide="database" class="w-4 h-4"></i></span>
+            <h3 class="font-bold text-slate-900 dark:text-white">Database &amp; Security</h3>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            MySQL, data integrity, transaction isolation, audit logs, RBAC, OWASP Top 10 basics, Burp Suite, OWASP ZAP.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-midnight-800 p-6">
+          <div class="flex items-center gap-2.5 mb-4">
+            <span class="p-2 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-200"><i data-lucide="git-branch" class="w-4 h-4"></i></span>
+            <h3 class="font-bold text-slate-900 dark:text-white">Tools &amp; Collaboration</h3>
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-mono">
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Git</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">GitHub Actions</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Jenkins</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Docker</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Allure</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Jira</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">ClickUp</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700/60 text-slate-800 dark:text-slate-200">Agile/Scrum</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9. Education, Training & Languages -->
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-midnight-800 p-6">
+          <div class="text-xs font-mono font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-2">Education</div>
+          <h4 class="font-bold text-slate-900 dark:text-white">B.Sc. in Computer Science and Engineering</h4>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Daffodil International University</p>
+          <p class="text-xs font-mono text-slate-500 dark:text-slate-400 mt-2">2018 – 2022</p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-midnight-800 p-6">
+          <div class="text-xs font-mono font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-2">Professional Training</div>
+          <ul class="space-y-2 text-sm text-slate-700 dark:text-slate-300">
+            <li><span class="font-semibold text-slate-900 dark:text-white">SQA and Cyber Security</span> — IT Training BD</li>
+            <li><span class="font-semibold text-slate-900 dark:text-white">Full Stack Web Development</span> — Skill Jobs (Python, Django, React)</li>
+          </ul>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-midnight-800 p-6">
+          <div class="text-xs font-mono font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400 mb-2">Languages</div>
+          <ul class="space-y-1.5 text-sm text-slate-700 dark:text-slate-300">
+            <li><span class="font-semibold text-slate-900 dark:text-white">Bangla:</span> Native</li>
+            <li><span class="font-semibold text-slate-900 dark:text-white">English:</span> Professional working proficiency</li>
+            <li><span class="font-semibold text-slate-900 dark:text-white">Hindi:</span> Conversational</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Contact & Inquiry Section -->
+  <section id="contact" class="py-20 lg:py-24 bg-white dark:bg-midnight-900/60 border-t border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-mono font-semibold uppercase tracking-widest text-brand-600 dark:text-brand-400">Let's Connect</span>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">Ready to ship with confidence?</h2>
+            <p class="mt-3 text-slate-600 dark:text-slate-400 leading-relaxed">
+              Reach out for Full-Time / Remote SQA &amp; SDET opportunities, contractual automation sprints, or pre-launch QA audits.
+            </p>
+          </div>
+
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-3 p-4 rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-midnight-800">
+              <div class="flex items-center gap-3 min-w-0">
+                <span class="p-2.5 rounded-lg bg-brand-50 dark:bg-brand-500/15 text-brand-600 dark:text-brand-400 shrink-0">
+                  <i data-lucide="mail" class="w-4 h-4"></i>
+                </span>
+                <div class="min-w-0">
+                  <div class="text-xs text-slate-500 dark:text-slate-400">Email</div>
+                  <div class="text-sm font-semibold font-mono text-slate-900 dark:text-white truncate">rashed.sqa@gmail.com</div>
+                </div>
+              </div>
+              <button onclick="copyText('rashed.sqa@gmail.com', 'Email copied to clipboard!')" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-midnight-900 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 shrink-0 transition-colors">
+                Copy
+              </button>
+            </div>
+
+            <div class="flex items-center justify-between gap-3 p-4 rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-midnight-800">
+              <div class="flex items-center gap-3 min-w-0">
+                <span class="p-2.5 rounded-lg bg-emerald-50 dark:bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 shrink-0">
+                  <i data-lucide="phone" class="w-4 h-4"></i>
+                </span>
+                <div class="min-w-0">
+                  <div class="text-xs text-slate-500 dark:text-slate-400">Phone / WhatsApp</div>
+                  <div class="text-sm font-semibold font-mono text-slate-900 dark:text-white truncate">+880 1932 111520</div>
+                </div>
+              </div>
+              <button onclick="copyText('+880 1932 111520', 'Phone number copied!')" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-white dark:bg-midnight-900 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 shrink-0 transition-colors">
+                Copy
+              </button>
+            </div>
+
+            <div class="flex items-center gap-3 p-4 rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-midnight-800">
+              <span class="p-2.5 rounded-lg bg-slate-200/70 dark:bg-slate-700/60 text-slate-700 dark:text-slate-200 shrink-0">
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+              </span>
+              <div>
+                <div class="text-xs text-slate-500 dark:text-slate-400">Location</div>
+                <div class="text-sm font-semibold text-slate-900 dark:text-white">Dhaka, Bangladesh (Available Globally)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a href="https://linkedin.com/in/rashedujjaman-rion" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-midnight-800 hover:border-brand-500 text-xs font-mono font-medium text-slate-700 dark:text-slate-200 transition-colors">
+              <svg class="w-3.5 h-3.5 text-[#0A66C2] fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/rashedrion" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-midnight-800 hover:border-brand-500 text-xs font-mono font-medium text-slate-700 dark:text-slate-200 transition-colors">
+              <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              GitHub
+            </a>
+            <a href="https://wa.me/8801932111520" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-midnight-800 hover:border-emerald-500 text-xs font-mono font-medium text-slate-700 dark:text-slate-200 transition-colors">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5 text-emerald-600"></i>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div id="inquiry-form-wrapper" class="lg:col-span-7">
+          <div class="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-midnight-800 p-6 sm:p-8 shadow-sm">
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Project / Job Inquiry</h3>
+            <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Send a quick brief and I will get back to you promptly.</p>
+
+            <form id="inquiry-form" class="mt-6 space-y-4" novalidate>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1.5">Your Name *</label>
+                  <input type="text" id="name" required placeholder="Alex Morgan" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-midnight-900 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500/40 focus:border-brand-500 transition-all" />
+                </div>
+                <div>
+                  <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1.5">Email Address *</label>
+                  <input type="email" id="email" required placeholder="alex@company.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-midnight-900 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500/40 focus:border-brand-500 transition-all" />
+                </div>
+              </div>
+
+              <div>
+                <label for="engagement" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1.5">Engagement Type *</label>
+                <select id="engagement" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-midnight-900 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500/40 focus:border-brand-500 transition-all">
+                  <option value="Full-Time Role">Full-Time Role</option>
+                  <option value="Part-Time / Hourly">Part-Time / Hourly</option>
+                  <option value="Contractual QA Sprint">Contractual QA Sprint</option>
+                  <option value="Load & Security Audit">Load &amp; Security Audit</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 mb-1.5">Message / Project Scope *</label>
+                <textarea id="message" rows="4" required placeholder="Share your role details, tech stack, or QA testing timeline..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-midnight-900 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500/40 focus:border-brand-500 transition-all resize-none"></textarea>
+              </div>
+
+              <div id="form-error" class="hidden text-xs font-medium text-rose-600 dark:text-rose-400"></div>
+
+              <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-slate-900 hover:bg-brand-600 dark:bg-brand-600 dark:hover:bg-brand-700 text-white text-sm font-semibold shadow-sm transition-all">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Send Inquiry</span>
+              </button>
+            </form>
+
+            <div id="form-success" class="hidden text-center py-8 space-y-3">
+              <div class="w-12 h-12 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mx-auto">
+                <i data-lucide="check-circle-2" class="w-6 h-6"></i>
+              </div>
+              <h4 class="text-lg font-bold text-slate-900 dark:text-white">Ready to Send!</h4>
+              <p class="text-sm text-slate-600 dark:text-slate-400 max-w-md mx-auto">
+                Your inquiry is ready. Click below to send it directly via Gmail, WhatsApp, or copy the message.
+              </p>
+              <div class="flex flex-wrap justify-center gap-3 pt-2">
+                <a id="gmail-btn" href="https://mail.google.com/mail/?view=cm&fs=1&to=rashed.sqa@gmail.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold transition-colors">
+                  <i data-lucide="mail" class="w-3.5 h-3.5"></i> Send via Gmail
+                </a>
+                <a id="wa-btn" href="https://wa.me/8801932111520" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition-colors">
+                  <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> Send via WhatsApp
+                </a>
+                <button type="button" id="copy-msg-btn" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-midnight-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold transition-colors">
+                  <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy Message
+                </button>
+              </div>
+              <button type="button" onclick="resetInquiryForm()" class="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-brand-600 hover:underline">
+                Edit message
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Minimal Footer -->
+  <footer class="border-t border-slate-200/80 dark:border-slate-800/80 bg-[#F8FAFC] dark:bg-midnight-950 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+      <p>© 2026 Md. Rashedujjaman · SQA Engineer &amp; QA Automation Specialist</p>
+      <div class="flex items-center gap-4">
+        <a href="https://linkedin.com/in/rashedujjaman-rion" target="_blank" rel="noopener noreferrer" class="hover:text-brand-600 transition-colors">LinkedIn</a>
+        <a href="https://github.com/rashedrion" target="_blank" rel="noopener noreferrer" class="hover:text-brand-600 transition-colors">GitHub</a>
+        <a href="mailto:rashed.sqa@gmail.com" class="hover:text-brand-600 transition-colors">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button (Bottom Right) -->
+  <a id="whatsapp-float" href="https://wa.me/8801932111520" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-40 inline-flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-lg shadow-emerald-600/30 transition-transform hover:scale-105">
+    <i data-lucide="message-circle" class="w-5 h-5"></i>
+  </a>
+
+  <!-- Interactive Case Study Detail Modal -->
+  <div id="case-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm">
+    <div class="w-full max-w-2xl rounded-2xl border border-slate-200/80 dark:border-slate-700 bg-white dark:bg-midnight-800 shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-200/80 dark:border-slate-700 flex items-center justify-between">
+        <div>
+          <span id="modal-category" class="text-[11px] font-mono font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400"></span>
+          <h3 id="modal-title" class="text-xl font-bold text-slate-900 dark:text-white mt-0.5"></h3>
+        </div>
+        <button id="modal-close" aria-label="Close modal" class="p-2 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-6 space-y-5 max-h-[75vh] overflow-y-auto">
+        <div>
+          <h4 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Overview</h4>
+          <p id="modal-overview" class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed"></p>
+        </div>
+        <div>
+          <h4 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Tech Stack</h4>
+          <div id="modal-stack" class="flex flex-wrap gap-2"></div>
+        </div>
+        <div>
+          <h4 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Scope &amp; Key Validations</h4>
+          <ul id="modal-validations" class="space-y-2 text-sm text-slate-700 dark:text-slate-300"></ul>
+        </div>
+      </div>
+      <div class="px-6 py-4 border-t border-slate-200/80 dark:border-slate-700 bg-slate-50/70 dark:bg-midnight-900/50 flex justify-end gap-3">
+        <button onclick="closeModal()" class="px-4 py-2 rounded-lg text-sm font-semibold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Close</button>
+        <a href="#contact" onclick="closeModal()" class="px-4 py-2 rounded-lg text-sm font-semibold bg-brand-600 hover:bg-brand-700 text-white transition-colors">Discuss Similar Project</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container (Above WhatsApp Button) -->
+  <div id="toast-container" class="fixed bottom-20 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <script>
+    if (window.lucide) lucide.createIcons();
+
+    // Typing Animation
+    const typingEl = document.getElementById('typing-role');
+    if (typingEl) {
+      const roles = ['SQA Engineer & Test Automation Specialist'];
+      let roleIndex = 0;
+      let charIndex = 0;
+      let isDeleting = false;
+
+      function typeEffect() {
+        const currentRole = roles[roleIndex];
+        if (isDeleting) {
+          typingEl.textContent = currentRole.substring(0, charIndex - 1);
+          charIndex--;
+        } else {
+          typingEl.textContent = currentRole.substring(0, charIndex + 1);
+          charIndex++;
+        }
+
+        let speed = isDeleting ? 45 : 85;
+        if (!isDeleting && charIndex === currentRole.length) {
+          speed = 2200;
+          isDeleting = true;
+        } else if (isDeleting && charIndex === 0) {
+          isDeleting = false;
+          roleIndex = (roleIndex + 1) % roles.length;
+          speed = 400;
+        }
+        setTimeout(typeEffect, speed);
+      }
+      typeEffect();
+    }
+
+    // Theme Toggle
+    const themeToggle = document.getElementById('theme-toggle');
+    const htmlEl = document.documentElement;
+    if (localStorage.getItem('theme') === 'dark') htmlEl.classList.add('dark');
+    if (themeToggle) {
+      themeToggle.addEventListener('click', () => {
+        htmlEl.classList.toggle('dark');
+        localStorage.setItem('theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+      });
+    }
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+      mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+    }
+
+    // Case Studies Data
+    const caseStudies = [
+      {
+        title: 'FinTech Digital Wallet and Microservices',
+        category: 'fintech',
+        categoryLabel: 'FinTech',
+        stack: ['Playwright', 'Postman', 'JMeter', 'SQL'],
+        summary: 'Deposits, withdrawals, double-entry ledger postings, API contracts, RBAC, and concurrent transaction race conditions.',
+        overview: 'Comprehensive manual, automated, API, and performance validation across a distributed digital wallet and microservices architecture to ensure zero financial discrepancy.',
+        validations: [
+          'Validated deposits, withdrawals, transaction status transitions, and currency calculations.',
+          'Verified double-entry ledger postings and SQL database consistency under load.',
+          'Tested API contracts, RBAC permissions, and concurrent transaction race conditions with JMeter.'
+        ]
+      },
+      {
+        title: 'Enterprise ERP and Financial Accounting',
+        category: 'erp-saas',
+        categoryLabel: 'ERP & SaaS',
+        stack: ['Cypress', 'Postman', 'Newman', 'MySQL'],
+        summary: 'Payroll, HR, inventory valuation, invoicing, tax calculations, and multi-branch DB integrity.',
+        overview: 'End-to-end QA ownership for an enterprise ERP covering accounting, HR, payroll, and multi-branch inventory operations.',
+        validations: [
+          'Automated core regression flows across payroll, invoicing, and approval workflows with Cypress.',
+          'Executed Newman API suites in CI to validate backend calculations and schemas.',
+          'Confirmed multi-branch database records and tax calculations directly in MySQL.'
+        ]
+      },
+      {
+        title: 'Lipika AI Generative SaaS Platform',
+        category: 'erp-saas',
+        categoryLabel: 'ERP & SaaS',
+        stack: ['Cypress', 'Postman'],
+        summary: 'AI workflows, token limits, onboarding, subscription billing, and rate-limit enforcement.',
+        overview: 'Functional, API, and subscription-state testing for a generative AI SaaS platform ensuring predictable metering and billing reliability.',
+        validations: [
+          'Tested AI generation workflows, token usage limits, and user onboarding flows.',
+          'Validated subscription billing state transitions and access gates.',
+          'Verified REST API behavior and rate-limit enforcement under simulated load.'
+        ]
+      },
+      {
+        title: 'Multi-Vendor E-commerce and Checkout',
+        category: 'web-ai',
+        categoryLabel: 'Web & AI',
+        stack: ['Selenium WebDriver', 'Postman', 'MySQL'],
+        summary: 'Cart, coupons, checkout, payment callbacks, and cross-device verification.',
+        overview: 'Automated and cross-device manual testing for a multi-vendor marketplace covering the full buyer journey and payment reconciliation.',
+        validations: [
+          'Automated regression tests for cart operations, coupon rules, and checkout.',
+          'Verified asynchronous payment status callbacks and webhook updates.',
+          'Validated order and payment persistence across desktop and mobile layouts in MySQL.'
+        ]
+      },
+      {
+        title: 'DrawFin SME Software with POS',
+        category: 'erp-saas',
+        categoryLabel: 'ERP & SaaS',
+        stack: ['Manual', 'Automated', 'Security', 'Performance'],
+        summary: 'SME business workflows, POS operations, responsiveness, and stability.',
+        overview: 'End-to-end quality assurance of an SME POS and business management platform focusing on operational speed, protection, and reliability.',
+        validations: [
+          'Performed manual and automated testing of core SME and point-of-sale workflows.',
+          'Assessed system protection and basic security posture.',
+          'Evaluated responsiveness and stability under peak transactional workflows.'
+        ]
+      },
+      {
+        title: 'Payment Gateway & Support System',
+        category: 'fintech',
+        categoryLabel: 'FinTech',
+        stack: ['Manual', 'Automated', 'Security', 'Performance'],
+        summary: 'Transaction processing, support workflows, security, and performance.',
+        overview: 'Quality verification across payment-gateway processing pipelines and integrated customer support workflows.',
+        validations: [
+          'Tested transaction processing lifecycles through manual and automated regression suites.',
+          'Validated support-system ticketing and resolution workflows.',
+          'Conducted baseline security and performance assessments for stability.'
+        ]
+      },
+      {
+        title: 'Resume Analyzer',
+        category: 'web-ai',
+        categoryLabel: 'Web & AI',
+        stack: ['Automated Regression', 'Security', 'Performance'],
+        summary: 'Resume-analysis workflow protection, responsiveness, and regression stability.',
+        overview: 'Manual, functional, and automated regression testing for an intelligent resume-analysis web application.',
+        validations: [
+          'Automated regression checks for core resume-parsing and analysis workflows.',
+          'Conducted security testing to safeguard user-uploaded document workflows.',
+          'Evaluated responsiveness and performance stability across repeated runs.'
+        ]
+      }
+    ];
+
+    const gridEl = document.getElementById('case-studies-grid');
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    function renderCaseStudies(filter = 'all') {
+      if (!gridEl) return;
+      const items = filter === 'all' ? caseStudies : caseStudies.filter(c => c.category === filter);
+      gridEl.innerHTML = items.map(item => {
+        const originalIdx = caseStudies.indexOf(item);
+        return `
+          <button onclick="openModal(${originalIdx})" class="text-left group rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-midnight-800 p-6 hover:border-brand-500/60 hover:shadow-lg hover:shadow-slate-900/5 transition-all flex flex-col justify-between h-full">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-[11px] font-mono font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-brand-50 dark:bg-brand-500/15 text-brand-700 dark:text-brand-400">${item.categoryLabel}</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-brand-600 transition-colors"></i>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors">${item.title}</h3>
+              <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">${item.summary}</p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-700/70 flex flex-wrap gap-1.5">
+              ${item.stack.map(t => `<span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300">${t}</span>`).join('')}
+            </div>
+          </button>
+        `;
+      }).join('');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-slate-900', 'dark:bg-brand-600', 'text-white', 'shadow-sm');
+          b.classList.add('text-slate-600', 'dark:text-slate-300');
+        });
+        btn.classList.add('bg-slate-900', 'dark:bg-brand-600', 'text-white', 'shadow-sm');
+        btn.classList.remove('text-slate-600', 'dark:text-slate-300');
+        renderCaseStudies(btn.dataset.filter);
+      });
+    });
+    renderCaseStudies('all');
+
+    // Modal Logic
+    const caseModal = document.getElementById('case-modal');
+    const modalClose = document.getElementById('modal-close');
+    function openModal(index) {
+      const item = caseStudies[index];
+      document.getElementById('modal-category').textContent = item.categoryLabel;
+      document.getElementById('modal-title').textContent = item.title;
+      document.getElementById('modal-overview').textContent = item.overview;
+      document.getElementById('modal-stack').innerHTML = item.stack.map(t => `<span class="px-2.5 py-1 rounded-md text-xs font-mono bg-brand-50 dark:bg-brand-500/15 text-brand-700 dark:text-brand-300 border border-brand-200/60 dark:border-brand-800">${t}</span>`).join('');
+      document.getElementById('modal-validations').innerHTML = item.validations.map(v => `<li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0"></span><span>${v}</span></li>`).join('');
+      caseModal.classList.remove('hidden');
+      caseModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal() {
+      caseModal.classList.add('hidden');
+      caseModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    if (modalClose) modalClose.addEventListener('click', closeModal);
+    if (caseModal) caseModal.addEventListener('click', e => { if (e.target === caseModal) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && caseModal && !caseModal.classList.contains('hidden')) closeModal(); });
+
+    // Toast Notification
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'pointer-events-auto flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-semibold shadow-lg transition-all duration-300';
+      toast.innerHTML = `<i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 dark:text-emerald-600"></i><span>${message}</span>`;
+      container.appendChild(toast);
+      if (window.lucide) lucide.createIcons();
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(8px)';
+        setTimeout(() => toast.remove(), 300);
+      }, 2400);
+    }
+
+    function copyText(text, msg) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => showToast(msg));
+      } else {
+        const temp = document.createElement('textarea');
+        temp.value = text;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        temp.remove();
+        showToast(msg);
+      }
+    }
+
+    function preselectEngagement(val) {
+      const select = document.getElementById('engagement');
+      if (select) select.value = val;
+    }
+
+    // Contact Form (Gmail Web Compose + WhatsApp + Copy Message)
+    const inquiryForm = document.getElementById('inquiry-form');
+    const formError = document.getElementById('form-error');
+    const formSuccess = document.getElementById('form-success');
+    const copyMsgBtn = document.getElementById('copy-msg-btn');
+    let latestFormattedMessage = '';
+
+    if (inquiryForm) {
+      inquiryForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const engagement = document.getElementById('engagement').value;
+        const message = document.getElementById('message').value.trim();
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!name || !email || !message) {
+          formError.textContent = 'Please fill in all required fields.';
+          formError.classList.remove('hidden');
+          return;
+        }
+        if (!emailRegex.test(email)) {
+          formError.textContent = 'Please enter a valid email address.';
+          formError.classList.remove('hidden');
+          return;
+        }
+
+        const rawSubject = `[QA Inquiry] ${engagement} — from ${name}`;
+        latestFormattedMessage = `Name: ${name}\nEmail: ${email}\nEngagement: ${engagement}\n\nMessage:\n${message}`;
+
+        const subject = encodeURIComponent(rawSubject);
+        const body = encodeURIComponent(latestFormattedMessage);
+
+        const gmailBtn = document.getElementById('gmail-btn');
+        const waBtn = document.getElementById('wa-btn');
+
+        if (gmailBtn) {
+          gmailBtn.href = `https://mail.google.com/mail/?view=cm&fs=1&to=rashed.sqa@gmail.com&su=${subject}&body=${body}`;
+        }
+        if (waBtn) {
+          waBtn.href = `https://wa.me/8801932111520?text=${body}`;
+        }
+
+        formError.classList.add('hidden');
+        inquiryForm.classList.add('hidden');
+        formSuccess.classList.remove('hidden');
+        showToast('Inquiry ready to send!');
+      });
+    }
+
+    if (copyMsgBtn) {
+      copyMsgBtn.addEventListener('click', () => {
+        if (latestFormattedMessage) {
+          copyText(latestFormattedMessage, 'Inquiry message copied!');
+        }
+      });
+    }
+
+    function resetInquiryForm() {
+      formSuccess.classList.add('hidden');
+      inquiryForm.classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
